@@ -109,10 +109,12 @@ The aggressive scan provides detailed information about the Metasploitable 2 sys
 ## Note
 This scan is performed only on the authorized Metasploitable 2 lab environment
 
-<img width="1280" height="800" alt="step 5" src="https://github.com/user-attachments/assets/b9b7b6b9-b427-4632-9b3b-8b3f84f67df6" />
 <img width="1280" height="800" alt="step 5 aggressive scan" src="https://github.com/user-attachments/assets/abc8c1c4-3be4-469b-b0ba-10ae9b4ca9e5" />
+<img width="1280" height="800" alt="step 5" src="https://github.com/user-attachments/assets/b9b7b6b9-b427-4632-9b3b-8b3f84f67df6" />
 <img width="1280" height="753" alt="step 5 (3)" src="https://github.com/user-attachments/assets/e6cc555d-b82e-4413-8041-ffcf8d9fac55" />
 <img width="1280" height="800" alt="step 5 (2)" src="https://github.com/user-attachments/assets/cf569951-0296-494e-adb4-174c32ebbfab" />
+
+
 
 
 
