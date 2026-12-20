@@ -84,7 +84,8 @@ To detect the operating system running on the Metasploitable 2 target machine.
 ## Result
 The Nmap scan attempts to identify the operating system and provides information about the target's OS.
 
-<img width="7000" height="400" alt="step 4 os detection" src="https://github.com/user-attachments/assets/3a23e634-2e33-429d-a437-2ffbdb4ef91e" />
+<img width="1280" height="800" alt="step 4 os detection" src="https://github.com/user-attachments/assets/7d906be4-c224-4c35-8889-4a09bd12b8cc" />
+
 
 
 
