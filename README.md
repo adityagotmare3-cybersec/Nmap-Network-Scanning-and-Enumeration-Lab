@@ -200,6 +200,21 @@ The project helped in understanding host discovery, port scanning, service and v
 
 Overall, Nmap is a useful tool for identifying network information and analyzing the security posture of systems in an authorized environment.
 
+## Final Result
+The Nmap Network Scanning and Enumeration Lab was successfully completed on the authorized Metasploitable 2 target.
+
+- Target IP: 192.168.28.130
+- Host was successfully discovered.
+- Open ports were identified.
+- Running services and their versions were detected.
+- Agressive scanning with verbos mode were used to perform to scan all the detailed information about a target host. It enables multiple scanning features, including:
+- Aggressive scanning was performed to collect detailed information.
+- Zenmap provides a user-friendly graphical interface for Nmap, making network scanning and enumeration easier to perform and analyze. It helps identify active hosts, open ports, running services, and network topology. Through this practical, I gained hands-on experience in network reconnaissance, host discovery, and analyzing scan results using Zenmap.
+
+## Final Outcome
+The project successfully demonstrated the practical use of Nmap for network discovery, port scanning, service enumeration, OS detection, and security analysis in an authorized lab environment.
+
+Regards Aditya Gotmare Cyber Security Student
 
 
 
