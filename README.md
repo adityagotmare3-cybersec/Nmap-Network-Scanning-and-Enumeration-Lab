@@ -159,12 +159,28 @@ sudo nmap -A -v 192.168.28.130
 <img width="1280" height="800" alt="step 6 (3)" src="https://github.com/user-attachments/assets/d8b50a78-e903-41e8-abbc-135eda0fe97e" />
 <img width="1280" height="800" alt="step 6 (2)" src="https://github.com/user-attachments/assets/f02ceae4-fc74-4966-8b02-a23f5a068907" />
 
-## Step:-11 ZENMAP
+## Step:-10 ZENMAP
 Use ZENMAP SCAN to target ip Address collect all data (host name, ip, port, OS) Target ip address (192.168.28.130)
 
 ## Open Ports & hosts
 <img width="1280" height="800" alt="open ports" src="https://github.com/user-attachments/assets/8d641787-0575-43c5-aa38-816b5faf74a5" />
 
+## Topology
+<img width="1280" height="800" alt="topology" src="https://github.com/user-attachments/assets/b3ae994c-55d6-46bd-85f7-1e472f4c8bcf" />
+
+## Host Details
+<img width="1280" height="800" alt="host details" src="https://github.com/user-attachments/assets/dc3bc27c-c42a-4f70-ad54-3cbb9aed5f85" />
+
+## NMAP Output
+<img width="1280" height="800" alt="no8" src="https://github.com/user-attachments/assets/a71c1d07-1478-4b60-b6c6-f2c3a9f1c91d" />
+<img width="1280" height="800" alt="no7" src="https://github.com/user-attachments/assets/749e107d-1da5-4815-8248-4acf7e757a2d" />
+<img width="1280" height="800" alt="no6" src="https://github.com/user-attachments/assets/e05b4310-d21d-443f-a5b1-08636242fd26" />
+<img width="1280" height="800" alt="no5" src="https://github.com/user-attachments/assets/71c945c9-6a8f-45b2-98a5-506a435ae612" />
+<img width="1280" height="800" alt="no3" src="https://github.com/user-attachments/assets/4d7c29af-72de-49b2-bc63-7dda4802c75e" />
+<img width="1280" height="800" alt="no2" src="https://github.com/user-attachments/assets/e1992450-820d-49cc-bd31-d19bee00dcd6" />
+<img width="1280" height="800" alt="no 4" src="https://github.com/user-attachments/assets/d4c68a9d-3ed7-4c28-a97a-431df7c2a8e5" />
+<img width="1280" height="800" alt="no 1" src="https://github.com/user-attachments/assets/2ab69103-319f-4bbb-a5ba-386a0938492b" />
+<img width="1280" height="800" alt="nmap output" src="https://github.com/user-attachments/assets/c941bd9e-c452-4558-918a-625bd48b7fe6" />
 
 
 
