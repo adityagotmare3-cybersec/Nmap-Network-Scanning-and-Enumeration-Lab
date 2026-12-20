@@ -120,8 +120,6 @@ In this step, the results obtained from the different Nmap scans are reviewed an
 192.168.28.130
 ## Summary
 
-### Summary
-
 | Scan Type | Nmap Command | Purpose |
 |---|---|---|
 | Host Discovery | `nmap -sn 192.168.126.131` | Check whether the host is active |
