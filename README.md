@@ -73,5 +73,20 @@ To identify the running services and their versions on the Metasploitable 2 targ
 
 <img width="700" height="400" alt="step 3 service version" src="https://github.com/user-attachments/assets/a8ef5933-d25c-4210-aa1f-5506913fe1cd" />
 
+## Step 5: OS Detection
+In this step, Nmap is used to identify the operating system of the target machine.
+## Command
+nmap -O 192.168.28.130
+## Purpose
+To detect the operating system running on the Metasploitable 2 target machine.
+## Target IP
+192.168.28.130
+## Result
+The Nmap scan attempts to identify the operating system and provides information about the target's OS.
+
+<img width="7000" height="400" alt="step 4 os detection" src="https://github.com/user-attachments/assets/3a23e634-2e33-429d-a437-2ffbdb4ef91e" />
+
+
+
 
 
