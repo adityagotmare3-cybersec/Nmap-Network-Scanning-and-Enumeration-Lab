@@ -122,12 +122,12 @@ In this step, the results obtained from the different Nmap scans are reviewed an
 
 | Scan Type | Nmap Command | Purpose |
 |---|---|---|
-| Host Discovery | `nmap -sn 192.168.126.131` | Check whether the host is active |
-| Port Scanning | `nmap 192.168.126.131` | Identify open ports |
-| Service Detection | `nmap -sV 192.168.126.131` | Identify services and versions |
-| OS Detection | `nmap -O 192.168.126.131` | Identify the operating system |
-| Vulnerability Scan | `nmap --script vuln 192.168.126.131` | Check for potential vulnerabilities |
-| Aggressive Scan | `nmap -A 192.168.126.131` | Collect detailed target information |
+| Host Discovery | `nmap -sn 192.168.28.130` | Check whether the host is active |
+| Port Scanning | `nmap 192.168.28.130` | Identify open ports |
+| Service Detection | `nmap -sV 192.168.28.130` | Identify services and versions |
+| OS Detection | `nmap -O 192.168.28.130` | Identify the operating system |
+| Vulnerability Scan | `nmap --script vuln 192.168.28.130` | Check for potential vulnerabilities |
+| Aggressive Scan | `nmap -A 192.168.28.130` | Collect detailed target information |
 
 ## Key Findings
 - The target host is up and reachable.
@@ -138,6 +138,28 @@ In this step, the results obtained from the different Nmap scans are reviewed an
 - The target provides a good environment for practicing network scanning and enumeration
 
 ## Step 9 : Agressive scan with verbos mode
+
+## Description:
+The Nmap Aggressive Scan is used to gather detailed information about a target host. It enables multiple scanning features, including:
+- OS Detection: Identifies the target operating system.
+- Version Detection: Detects versions of running services.
+- Script Scanning: Runs default NSE scripts to gather additional information.
+- Traceroute: Identifies the network path to the target.
+- Verbose Mode (-v): Displays detailed scan progress and output.
+
+## Purpose:
+To perform detailed network reconnaissance and identify open ports, running services, OS information, and potential security weaknesses.
+
+## Command:
+sudo nmap -A -v 192.168.28.130
+
+<img width="1280" height="800" alt="step 6" src="https://github.com/user-attachments/assets/59f6b9af-8ce7-4d46-b720-e49705593761" />
+<img width="1280" height="800" alt="step 6 aggressive scan with verbose mode" src="https://github.com/user-attachments/assets/39093d55-7e8a-4737-8719-ba6887c2c1a2" />
+<img width="1280" height="739" alt="step 6 (5)" src="https://github.com/user-attachments/assets/3d9f9496-1789-4330-a891-13a76bd3a179" />
+<img width="1280" height="800" alt="step 6 (4)" src="https://github.com/user-attachments/assets/274d42d0-0b7c-4688-8f54-7398b41bff39" />
+<img width="1280" height="800" alt="step 6 (3)" src="https://github.com/user-attachments/assets/d8b50a78-e903-41e8-abbc-135eda0fe97e" />
+<img width="1280" height="800" alt="step 6 (2)" src="https://github.com/user-attachments/assets/f02ceae4-fc74-4966-8b02-a23f5a068907" />
+
 
 
 
