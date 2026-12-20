@@ -18,3 +18,10 @@ In this project, Nmap is used to perform host discovery, full TCP port scanning,
 - Target Machine (Metasploitable 2) – Used as the authorized scanning target.
 - VMware – Used to create the lab environment.
 - Networking Basics – Required to understand IPs, ports, and services.
+## Step 1: Lab Setup & Target Identification
+In this step, Kali Linux and Metasploitable 2 are started in the virtual lab environment. The IP address of the Metasploitable 2 machine is identified before performing Nmap scanning.
+## Command
+ifconfig or ip addr
+## Target IP Address
+192.168.28.130
+
