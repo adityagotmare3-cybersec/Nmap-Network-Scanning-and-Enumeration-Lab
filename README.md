@@ -137,6 +137,7 @@ In this step, the results obtained from the different Nmap scans are reviewed an
 - NSE scanning can be used to identify potential security weaknesses.
 - The target provides a good environment for practicing network scanning and enumeration
 
+## Step 9 : Agressive scan with verbos mode
 
 
 
