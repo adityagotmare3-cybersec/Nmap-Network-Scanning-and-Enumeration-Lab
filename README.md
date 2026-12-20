@@ -34,4 +34,9 @@ Metasploitable 2 – Authorized Lab Target
 
 ## Step 2: Host Discovery
 In this step, Nmap is used to check whether the target machine is active and reachable on the network.
-
+## Command
+nmap -sn 192.168.28.130
+## Purpose
+To discover whether the Metasploitable 2 machine is active on the network.
+## Target IP
+192.168.28.130
