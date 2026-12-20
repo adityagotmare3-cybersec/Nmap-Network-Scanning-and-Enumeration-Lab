@@ -32,4 +32,6 @@ Metasploitable 2 – Authorized Lab Target
 
 <img width="700" height="400" alt="Screenshot 2026-12-17 183116" src="https://github.com/user-attachments/assets/49a874f7-78a5-438e-8078-7e010536e0d0" />
 
+## Step 2: Host Discovery
+In this step, Nmap is used to check whether the target machine is active and reachable on the network.
 
