@@ -114,6 +114,22 @@ This scan is performed only on the authorized Metasploitable 2 lab environment
 <img width="1280" height="753" alt="step 5 (3)" src="https://github.com/user-attachments/assets/e6cc555d-b82e-4413-8041-ffcf8d9fac55" />
 <img width="1280" height="800" alt="step 5 (2)" src="https://github.com/user-attachments/assets/cf569951-0296-494e-adb4-174c32ebbfab" />
 
+## Step 8: Scan Summary & Analysis
+In this step, the results obtained from the different Nmap scans are reviewed and analyzed to understand the network exposure of the Metasploitable 2 target.
+## Target IP
+192.168.28.130
+## Summary
+
+### Summary
+
+| Scan Type | Nmap Command | Purpose |
+|---|---|---|
+| Host Discovery | `nmap -sn 192.168.126.131` | Check whether the host is active |
+| Port Scanning | `nmap 192.168.126.131` | Identify open ports |
+| Service Detection | `nmap -sV 192.168.126.131` | Identify services and versions |
+| OS Detection | `nmap -O 192.168.126.131` | Identify the operating system |
+| Vulnerability Scan | `nmap --script vuln 192.168.126.131` | Check for potential vulnerabilities |
+| Aggressive Scan | `nmap -A 192.168.126.131` | Collect detailed target information |
 
 
 
