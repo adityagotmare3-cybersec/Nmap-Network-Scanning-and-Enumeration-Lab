@@ -88,6 +88,33 @@ Note: OS detection may not always be accurate and can depend on the target confi
 
 <img width="1280" height="800" alt="step 4 os detection" src="https://github.com/user-attachments/assets/7d906be4-c224-4c35-8889-4a09bd12b8cc" />
 
+## Step 7: Aggressive Scan
+In this step, Nmap is used to perform an aggressive scan to gather detailed information about the target system.
+## Command
+nmap -A 192.168.28.130
+## Purpose
+To collect detailed information about the target, including open ports, services, service versions, operating system, and network information.
+## Target IP
+192.168.28.130 
+## Information Gathered
+- Open ports
+- Running services
+- Service versions
+- Operating system details
+- Network information
+- Additional script-based information
+
+## Result
+The aggressive scan provides detailed information about the Metasploitable 2 system and its running services.
+## Note
+This scan is performed only on the authorized Metasploitable 2 lab environment
+
+<img width="1280" height="800" alt="step 5" src="https://github.com/user-attachments/assets/b9b7b6b9-b427-4632-9b3b-8b3f84f67df6" />
+<img width="1280" height="800" alt="step 5 aggressive scan" src="https://github.com/user-attachments/assets/abc8c1c4-3be4-469b-b0ba-10ae9b4ca9e5" />
+<img width="1280" height="753" alt="step 5 (3)" src="https://github.com/user-attachments/assets/e6cc555d-b82e-4413-8041-ffcf8d9fac55" />
+<img width="1280" height="800" alt="step 5 (2)" src="https://github.com/user-attachments/assets/cf569951-0296-494e-adb4-174c32ebbfab" />
+
+
 
 
 
