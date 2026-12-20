@@ -49,3 +49,16 @@ This confirms that the target machine is reachable and ready for further scannin
 
 <img width="1280" height="163" alt="step 1 host discovery" src="https://github.com/user-attachments/assets/6d10645c-d625-4a2c-82c2-e187b36d165f" />
 
+## Step 3: Port Scanning
+In this step, Nmap is used to scan the target machine and identify open TCP ports.
+## Command
+nmap -p- 192.168.28.130
+## Purpose
+To identify open ports and the services running on the Metasploitable 2 target.
+## Target IP
+192.168.28.130
+## Expected Result
+Nmap will display the open ports, port numbers, protocols, and associated services.
+
+<img width="700" height="400" alt="step 2 basic port scan" src="https://github.com/user-attachments/assets/10fbc543-2ffa-4343-a920-e95920786581" />
+
