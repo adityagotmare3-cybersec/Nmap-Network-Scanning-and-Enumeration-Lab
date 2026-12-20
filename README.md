@@ -62,3 +62,16 @@ Nmap will display the open ports, port numbers, protocols, and associated servic
 
 <img width="700" height="400" alt="step 2 basic port scan" src="https://github.com/user-attachments/assets/10fbc543-2ffa-4343-a920-e95920786581" />
 
+## Step 4: Service and Version Detection
+In this step, Nmap is used to identify the services running on the open ports and detect their version information.
+## Command
+nmap -sV 192.168.28.130
+## Purpose
+To identify the running services and their versions on the Metasploitable 2 target.
+## Target IP
+192.168.28.130
+
+<img width="700" height="400" alt="step 3 service version" src="https://github.com/user-attachments/assets/a8ef5933-d25c-4210-aa1f-5506913fe1cd" />
+
+
+
