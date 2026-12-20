@@ -1,1 +1,1 @@
-# Nmap-Network-Scanning-and-Enumeration-Lab
+# Nmap-and-Zenmap-Network-Scanning-and-Enumeration-Lab
