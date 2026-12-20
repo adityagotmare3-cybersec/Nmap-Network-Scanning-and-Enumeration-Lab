@@ -26,3 +26,9 @@ ifconfig or ip addr
 192.168.28.130
 
 ## Purpose
+To identify the IP address of the Metasploitable 2 target machine for further Nmap scanning.
+## Target
+Metasploitable 2 – Authorized Lab Target
+<img width="700" height="400" alt="Screenshot 2026-12-17 183116" src="https://github.com/user-attachments/assets/49a874f7-78a5-438e-8078-7e010536e0d0" />
+
+
