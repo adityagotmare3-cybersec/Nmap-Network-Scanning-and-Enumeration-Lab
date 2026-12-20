@@ -40,3 +40,9 @@ nmap -sn 192.168.28.130
 To discover whether the Metasploitable 2 machine is active on the network.
 ## Target IP
 192.168.28.130
+## Expected Result
+If the target is active, Nmap will show:
+
+Host is up.
+
+This confirms that the target machine is reachable and ready for further scanning.
