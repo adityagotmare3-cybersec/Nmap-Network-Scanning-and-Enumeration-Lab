@@ -159,6 +159,11 @@ sudo nmap -A -v 192.168.28.130
 <img width="1280" height="800" alt="step 6 (3)" src="https://github.com/user-attachments/assets/d8b50a78-e903-41e8-abbc-135eda0fe97e" />
 <img width="1280" height="800" alt="step 6 (2)" src="https://github.com/user-attachments/assets/f02ceae4-fc74-4966-8b02-a23f5a068907" />
 
+## Step:-11 ZENMAP
+Use ZENMAP SCAN to target ip Address collect all data (host name, ip, port, OS) Target ip address (192.168.28.130)
+
+## Open Ports & hosts
+<img width="1280" height="800" alt="open ports" src="https://github.com/user-attachments/assets/8d641787-0575-43c5-aa38-816b5faf74a5" />
 
 
 
