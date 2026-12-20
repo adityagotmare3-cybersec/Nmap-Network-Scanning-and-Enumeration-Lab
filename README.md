@@ -11,3 +11,10 @@ In this project, Nmap is used to perform host discovery, full TCP port scanning,
 - To identify the operating system of a target system.
 - To perform basic network enumeration using Nmap.
 - To analyze and document the scan results.
+## Requirements
+- Kali Linux – Used for network scanning.
+- Nmap – Used to scan hosts, ports, and services.
+- Terminal – Used to run Nmap commands.
+- Target Machine (Metasploitable 2) – Used as the authorized scanning target.
+- VMware – Used to create the lab environment.
+- Networking Basics – Required to understand IPs, ports, and services.
