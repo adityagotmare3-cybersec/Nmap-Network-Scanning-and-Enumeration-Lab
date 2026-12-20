@@ -129,6 +129,17 @@ In this step, the results obtained from the different Nmap scans are reviewed an
 | Vulnerability Scan | `nmap --script vuln 192.168.126.131` | Check for potential vulnerabilities |
 | Aggressive Scan | `nmap -A 192.168.126.131` | Collect detailed target information |
 
+## Key Findings
+- The target host is up and reachable.
+- Multiple TCP ports are open.
+- Several network services are running on the target.
+- The operating system was detected as Linux 2.6.X.
+- NSE scanning can be used to identify potential security weaknesses.
+- The target provides a good environment for practicing network scanning and enumeration
+
+
+
+
 
 
 
