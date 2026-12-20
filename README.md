@@ -46,3 +46,6 @@ If the target is active, Nmap will show:
 Host is up.
 
 This confirms that the target machine is reachable and ready for further scanning.
+
+<img width="1280" height="163" alt="step 1 host discovery" src="https://github.com/user-attachments/assets/6d10645c-d625-4a2c-82c2-e187b36d165f" />
+
